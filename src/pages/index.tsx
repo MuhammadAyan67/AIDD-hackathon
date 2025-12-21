@@ -32,22 +32,22 @@ const BookModulesList: BookModuleItem[] = [
   {
     title: 'Module 1: Foundations of Physical AI',
     description: 'Explore the fundamental concepts and principles underlying Physical AI and intelligent robotics systems.',
-    link: '/docs/module1/chapter1',
+    link: '/docs/what-is-ai-native-development',
   },
   {
     title: 'Module 2: The Digital Twin (Gazebo & Unity)',
     description: 'Learn to build physics-accurate simulations and high-fidelity human-robot interaction scenarios using Gazebo and Unity.',
-    link: '/docs/module2/chapter1',
+    link: '/docs/introduction-to-prompt-engineering',
   },
   {
     title: 'Module 3: The AI-Robot Brain (NVIDIA Isaac™)',
     description: 'Dive into advanced perception, navigation, and training for humanoids with NVIDIA Isaac Sim, Isaac ROS Perception, and Nav2.',
-    link: '/docs/module3/chapter1',
+    link: '/docs/the-rise-of-ai-agents',
   },
   {
     title: 'Module 4: Voice-to-Action with LLMs',
     description: 'Discover how to enable robots to understand and execute commands using Large Language Models and voice interfaces.',
-    link: '/docs/module4/chapter1',
+    link: '/docs/introduction-to-ros-2',
   },
 ];
 
